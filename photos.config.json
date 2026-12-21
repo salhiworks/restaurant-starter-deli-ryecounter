@@ -1,0 +1,241 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/deli-ryecounter (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real deli replaces them with its own.",
+ "photos": [
+  {
+   "name": "hero",
+   "master": "generated/hero",
+   "ratio": "4:5",
+   "width": 1600,
+   "widths": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+   ],
+   "avif": true,
+   "alt": "A corned beef sandwich on seeded rye cut in half, the halves stacked with their cut faces forward, on white deli paper against pale green tiles"
+  },
+  {
+   "name": "share",
+   "master": "generated/room",
+   "ratio": "40:21",
+   "width": 1200,
+   "position": "centre",
+   "widths": [],
+   "alt": "A deli counter: a glass case of corned beef, pastrami and salami under a steel counter with a slicer, against pale green tiles"
+  },
+  {
+   "name": "corned-beef",
+   "master": "generated/hero",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Corned beef on seeded rye, cut in half and stacked, the thin rosy slices and spicy brown mustard showing"
+  },
+  {
+   "name": "pastrami",
+   "master": "generated/pastrami",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Pastrami on seeded rye, cut in half and stacked, every slice edged with a black-pepper crust"
+  },
+  {
+   "name": "reuben",
+   "master": "generated/reuben",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A griddled Reuben cut in half: corned beef, melted Swiss, sauerkraut and Russian dressing on rye"
+  },
+  {
+   "name": "polish-boy",
+   "master": "generated/polish-boy",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A Polish Boy: a grilled kielbasa in a soft bun under fries, coleslaw and barbecue sauce"
+  },
+  {
+   "name": "egg-salad",
+   "master": "generated/egg-salad",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Egg salad with chives and lettuce on challah, cut in half and stacked"
+  },
+  {
+   "name": "beet-reuben",
+   "master": "generated/beet-reuben",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A smoked beet Reuben cut in half: magenta beet slices, sauerkraut and pink dressing on griddled rye"
+  },
+  {
+   "name": "matzo-ball",
+   "master": "generated/matzo-ball",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A bowl of matzo ball soup with carrots, celery and dill in clear broth"
+  },
+  {
+   "name": "latkes",
+   "master": "generated/latkes",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Three crisp potato latkes with applesauce and sour cream"
+  },
+  {
+   "name": "pickles",
+   "master": "generated/pickles",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A glass dish of half-sour and full-sour pickle spears with dill and garlic"
+  },
+  {
+   "name": "black-and-white",
+   "master": "generated/black-and-white",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A black and white cookie, half vanilla and half chocolate icing, standing on its edge"
+  },
+  {
+   "name": "egg-cream",
+   "master": "generated/egg-cream",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A chocolate egg cream in a fluted soda glass with a tall white head and a long spoon"
+  },
+  {
+   "name": "tray",
+   "master": "generated/tray",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A round black tray of sandwich halves on rye and challah around a pile of pickle spears"
+  },
+  {
+   "name": "slicer",
+   "master": "generated/slicer",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "A steel slicer cutting thin slices from a pastrami brisket onto white deli paper"
+  },
+  {
+   "name": "rye",
+   "master": "generated/rye",
+   "ratio": "4:5",
+   "width": 1200,
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "Seeded rye loaves cooling on a wire rack, the front one sliced to show its crumb"
+  },
+  {
+   "name": "room",
+   "master": "generated/room",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "The deli counter: a glass case of corned beef, pastrami, salami and salads under a steel counter with a slicer, against pale green tiles"
+  }
+ ]
+}

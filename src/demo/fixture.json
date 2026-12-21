@@ -1,0 +1,2136 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/New_York",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 16,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 12,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 12,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 4,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 12,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 10,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "3cbdfc68-4257-4c5e-b576-73709701e3d5",
+        "name": "From the slicer",
+        "items": [
+          {
+            "id": "70f86eac-292c-4df3-8c1b-563e0e5cd580",
+            "name": "Corned beef on rye",
+            "image": "photos/corned-beef.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "de1bedc3-a80b-4086-8cf4-873de2349d15",
+              "f4d7cd2c-ee76-4f33-9dd5-6e990274854d",
+              "3ef3efe8-8506-480a-9d7f-a5ee452e7d87",
+              "0ef12f16-34b7-4262-953e-7878a8c398d4",
+              "2e40fe59-9bd5-4b9d-a1e5-be1ef8e885fb"
+            ],
+            "variants": [
+              {
+                "id": "ca7e8c4e-0102-43f3-b10d-bb8552499541",
+                "name": "Regular",
+                "price": 1450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "d89ab2a4-981f-48dc-9722-883e272a9d7b",
+                "name": "Overstuffed",
+                "price": 1895,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.621Z",
+            "categoryId": "3cbdfc68-4257-4c5e-b576-73709701e3d5",
+            "description": "Hand-sliced corned beef, piled on seeded rye with spicy brown mustard. A half-sour pickle on the side.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0a17831b-dd67-4ce2-9c30-3e27ef92812c",
+            "name": "Pastrami on rye",
+            "image": "photos/pastrami.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "de1bedc3-a80b-4086-8cf4-873de2349d15",
+              "f4d7cd2c-ee76-4f33-9dd5-6e990274854d",
+              "3ef3efe8-8506-480a-9d7f-a5ee452e7d87",
+              "0ef12f16-34b7-4262-953e-7878a8c398d4",
+              "2e40fe59-9bd5-4b9d-a1e5-be1ef8e885fb"
+            ],
+            "variants": [
+              {
+                "id": "0c864252-b975-47a6-875e-82a3c26bac8e",
+                "name": "Regular",
+                "price": 1550,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "eea791cf-5dac-4a0d-a4d5-2630ecaa891f",
+                "name": "Overstuffed",
+                "price": 1995,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.672Z",
+            "categoryId": "3cbdfc68-4257-4c5e-b576-73709701e3d5",
+            "description": "Smoked brisket with a black-pepper and coriander crust, sliced thick on seeded rye with spicy brown mustard.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "df0b4c30-6aaa-4d0f-b480-1c2c37c55675",
+            "name": "The Reuben",
+            "image": "photos/reuben.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "de1bedc3-a80b-4086-8cf4-873de2349d15",
+              "48e363bd-7ac5-4f0e-8886-5ce1c0d1eb50",
+              "0ef12f16-34b7-4262-953e-7878a8c398d4",
+              "2e40fe59-9bd5-4b9d-a1e5-be1ef8e885fb"
+            ],
+            "variants": [
+              {
+                "id": "abd7f638-e263-4be0-af29-1dcd8cf5ddcd",
+                "name": "Regular",
+                "price": 1625,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ba019b50-8f49-4be9-a347-8605c67a5cbe",
+                "name": "Overstuffed",
+                "price": 2050,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.680Z",
+            "categoryId": "3cbdfc68-4257-4c5e-b576-73709701e3d5",
+            "description": "Corned beef, Swiss, sauerkraut and Russian dressing on rye, griddled in butter until the cheese runs.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0db3f5eb-61ad-4b68-a4e0-427eb82a7b2c",
+            "name": "Polish Boy",
+            "image": "photos/polish-boy.jpg",
+            "price": 1350,
+            "visible": true,
+            "groupIds": [
+              "6053ff34-322d-419f-b943-4cdb66b9f4c1",
+              "2e40fe59-9bd5-4b9d-a1e5-be1ef8e885fb"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.688Z",
+            "categoryId": "3cbdfc68-4257-4c5e-b576-73709701e3d5",
+            "description": "The Cleveland one: a grilled kielbasa in a soft bun under fries, coleslaw and barbecue sauce. Eat it with a fork.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9162ace3-ea6d-4647-90cd-fefa2cdbcf59",
+            "name": "Smoked turkey & Swiss",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "de1bedc3-a80b-4086-8cf4-873de2349d15",
+              "f4d7cd2c-ee76-4f33-9dd5-6e990274854d",
+              "0ef12f16-34b7-4262-953e-7878a8c398d4",
+              "2e40fe59-9bd5-4b9d-a1e5-be1ef8e885fb"
+            ],
+            "variants": [
+              {
+                "id": "88f6fdb3-2b98-4c93-8715-fb86b308df72",
+                "name": "Regular",
+                "price": 1395,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "aaf0212b-1dbb-4a41-8652-ae84d6c9c088",
+                "name": "Overstuffed",
+                "price": 1795,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.694Z",
+            "categoryId": "3cbdfc68-4257-4c5e-b576-73709701e3d5",
+            "description": "Turkey breast smoked here, Swiss, lettuce, tomato and mayo on challah.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "00d37f76-54b0-4260-a86c-c098f5e2a075",
+            "name": "Tuna melt",
+            "image": null,
+            "price": 1295,
+            "visible": true,
+            "groupIds": [
+              "de1bedc3-a80b-4086-8cf4-873de2349d15",
+              "2e40fe59-9bd5-4b9d-a1e5-be1ef8e885fb"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.701Z",
+            "categoryId": "3cbdfc68-4257-4c5e-b576-73709701e3d5",
+            "description": "Tuna salad with celery and dill under melted cheddar, griddled on rye.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "eae582e3-2c72-4205-856b-8410e94cf96f",
+            "name": "Egg salad on challah",
+            "image": "photos/egg-salad.jpg",
+            "price": 1050,
+            "visible": true,
+            "groupIds": [
+              "de1bedc3-a80b-4086-8cf4-873de2349d15",
+              "2e40fe59-9bd5-4b9d-a1e5-be1ef8e885fb"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.721Z",
+            "categoryId": "3cbdfc68-4257-4c5e-b576-73709701e3d5",
+            "description": "Chopped egg, chives and black pepper with crisp lettuce on soft challah.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6d9b568f-d12d-460e-97a3-3a6d8e86a33b",
+            "name": "Smoked beet Reuben",
+            "image": "photos/beet-reuben.jpg",
+            "price": 1395,
+            "visible": true,
+            "groupIds": [
+              "de1bedc3-a80b-4086-8cf4-873de2349d15",
+              "2e40fe59-9bd5-4b9d-a1e5-be1ef8e885fb"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.729Z",
+            "categoryId": "3cbdfc68-4257-4c5e-b576-73709701e3d5",
+            "description": "Thin-sliced smoked beets, sauerkraut and a dairy-free Russian on griddled rye.",
+            "dietaryTags": [
+              "vegan",
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T16:32:11.551Z",
+        "description": "Brisket brined ten days, steamed for hours, sliced the minute your order comes in. Overstuffed means half again as much meat."
+      },
+      {
+        "id": "6668d8db-9de5-4120-88e9-5775f3595b83",
+        "name": "Soups & sides",
+        "items": [
+          {
+            "id": "4b8d0731-3309-42c7-95db-39753459172a",
+            "name": "Matzo ball soup",
+            "image": "photos/matzo-ball.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "bc2c074a-c2d0-4052-abe7-a64e5e124388",
+                "name": "Cup",
+                "price": 595,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "fea9572a-53bd-4e17-a40d-3288e910c57e",
+                "name": "Bowl",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "d17017b0-fd80-4020-b77b-4d966f5adac0",
+                "name": "Quart",
+                "price": 1695,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.737Z",
+            "categoryId": "6668d8db-9de5-4120-88e9-5775f3595b83",
+            "description": "One big, light matzo ball in clear chicken broth with carrots, celery and dill.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c42817b1-5dd7-4c89-abf8-3d7c2600ea8a",
+            "name": "Potato latkes",
+            "image": "photos/latkes.jpg",
+            "price": 895,
+            "visible": true,
+            "groupIds": [
+              "808810d4-d456-4061-9cf0-7911913b5917"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.743Z",
+            "categoryId": "6668d8db-9de5-4120-88e9-5775f3595b83",
+            "description": "Three of them, crisp at the edges and fried to order.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "33925f0e-915b-46db-ba1b-4208e81a5c9f",
+            "name": "Potato knish",
+            "image": null,
+            "price": 575,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-21T16:32:11.900Z",
+            "categoryId": "6668d8db-9de5-4120-88e9-5775f3595b83",
+            "description": "Peppery mashed potato and onion baked in a thin, crackly crust.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5d28474f-9963-4b1a-860d-5878de4d8292",
+            "name": "Pickle dish",
+            "image": "photos/pickles.jpg",
+            "price": 350,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.756Z",
+            "categoryId": "6668d8db-9de5-4120-88e9-5775f3595b83",
+            "description": "Half-sours and full-sours from our own barrels.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9f8fa103-05e7-4cb8-a86c-9bc2e473184a",
+            "name": "Coleslaw",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "e434ebf8-f971-4434-817b-f98749eb7b7d",
+                "name": "Cup",
+                "price": 395,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "427a6bcc-f5eb-4a58-bad7-edf6bdc01c26",
+                "name": "Pint",
+                "price": 795,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.762Z",
+            "categoryId": "6668d8db-9de5-4120-88e9-5775f3595b83",
+            "description": "Cabbage and carrot in a sweet-sour vinegar dressing. No mayo.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "fa02687a-227e-4bc9-af9f-36afb1945aab",
+            "name": "Potato salad",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "4151cdd1-8ea8-477e-ab99-01acd27a4792",
+                "name": "Cup",
+                "price": 425,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "49096266-0952-456f-8c93-0b182390e85c",
+                "name": "Pint",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.767Z",
+            "categoryId": "6668d8db-9de5-4120-88e9-5775f3595b83",
+            "description": "Red potatoes, mustard, dill and a little celery.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T16:32:11.602Z",
+        "description": "Soup made every morning; latkes fried to order."
+      },
+      {
+        "id": "971ffb33-8643-47f4-91b0-08d8e7ad886f",
+        "name": "By the pound",
+        "items": [
+          {
+            "id": "bb5e56e8-13b6-447a-9b59-b8a7b5128cc1",
+            "name": "Corned beef",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "837f430c-2d0e-442d-850c-b86c452b3cce"
+            ],
+            "variants": [
+              {
+                "id": "84249082-0743-4ff6-a053-f3937c033c0f",
+                "name": "½ lb",
+                "price": 1295,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "4fc3e367-6172-401c-aa0a-82534f9956fd",
+                "name": "1 lb",
+                "price": 2450,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.775Z",
+            "categoryId": "971ffb33-8643-47f4-91b0-08d8e7ad886f",
+            "description": "",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "57466d93-ee9b-4a3b-8478-67c8c8efdf2d",
+            "name": "Pastrami",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "837f430c-2d0e-442d-850c-b86c452b3cce"
+            ],
+            "variants": [
+              {
+                "id": "0019ceb2-7153-467c-a164-c130cfb28288",
+                "name": "½ lb",
+                "price": 1395,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "c3cb2682-1423-4983-be85-e04297ff242f",
+                "name": "1 lb",
+                "price": 2650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.783Z",
+            "categoryId": "971ffb33-8643-47f4-91b0-08d8e7ad886f",
+            "description": "",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b77150b4-13dc-42da-b1ff-8cee4c0c8344",
+            "name": "Smoked turkey breast",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "837f430c-2d0e-442d-850c-b86c452b3cce"
+            ],
+            "variants": [
+              {
+                "id": "a997c6b4-078f-431a-90d6-a50f28af751e",
+                "name": "½ lb",
+                "price": 1095,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e3767265-2270-48e5-a6ba-78ccab078d8e",
+                "name": "1 lb",
+                "price": 2050,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.790Z",
+            "categoryId": "971ffb33-8643-47f4-91b0-08d8e7ad886f",
+            "description": "",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "dea637b7-8a18-4885-83e1-5844ebbbe70d",
+            "name": "Beef salami",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "837f430c-2d0e-442d-850c-b86c452b3cce"
+            ],
+            "variants": [
+              {
+                "id": "224cf97f-b0f8-4bff-902a-64450359b855",
+                "name": "½ lb",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "9771f777-67f7-4dd8-8083-fec25e0f86a4",
+                "name": "1 lb",
+                "price": 1650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.795Z",
+            "categoryId": "971ffb33-8643-47f4-91b0-08d8e7ad886f",
+            "description": "",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2ed570eb-ceb6-4f9a-809e-9eaaa5c28da2",
+            "name": "Swiss cheese",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "837f430c-2d0e-442d-850c-b86c452b3cce"
+            ],
+            "variants": [
+              {
+                "id": "46d088a0-e1dd-4f78-a434-0b3b95fd6a4b",
+                "name": "½ lb",
+                "price": 595,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e909f8fd-5ad8-42fc-b53a-d81275135913",
+                "name": "1 lb",
+                "price": 1095,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.802Z",
+            "categoryId": "971ffb33-8643-47f4-91b0-08d8e7ad886f",
+            "description": "",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c70e862f-4f2f-490c-a8d3-86a2ca3a3780",
+            "name": "Seeded rye loaf",
+            "image": null,
+            "price": 795,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.808Z",
+            "categoryId": "971ffb33-8643-47f4-91b0-08d8e7ad886f",
+            "description": "Baked here every morning, sliced if you like.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T16:32:11.607Z",
+        "description": "From the deli case, sliced to order for your own sandwiches at home."
+      },
+      {
+        "id": "c8e8d3f4-a0bb-4752-be84-76f67357d1a5",
+        "name": "For the office",
+        "items": [
+          {
+            "id": "f6f3d955-3fe7-4d0f-b203-9d8fc2f59250",
+            "name": "Sandwich tray",
+            "image": "photos/tray.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "a92f3e59-3432-42bc-aed1-efa2b7dde826",
+              "a1f12c88-1496-4d84-a74d-18ed80539df0",
+              "cc462d20-57cb-4158-8ec0-df172e8d6de4"
+            ],
+            "variants": [
+              {
+                "id": "33b58bc5-bf34-43a5-826e-0df7a71d0f0a",
+                "name": "Serves 6 to 8",
+                "price": 8500,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "fbbc42e8-5803-4393-8319-70af0106b222",
+                "name": "Serves 10 to 12",
+                "price": 13500,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.812Z",
+            "categoryId": "c8e8d3f4-a0bb-4752-be84-76f67357d1a5",
+            "description": "Sandwiches cut in halves and labelled, pickles in the middle. Choose the mix and the bread.",
+            "dietaryTags": [],
+            "maxQuantity": 4,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "17ecc29f-7a55-47db-b5db-e5c1d0b5a728",
+            "name": "Deli box for two",
+            "image": null,
+            "price": 4200,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.819Z",
+            "categoryId": "c8e8d3f4-a0bb-4752-be84-76f67357d1a5",
+            "description": "A corned beef and a pastrami, both regular on rye, a pint of coleslaw, pickles and two black and white cookies.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T16:32:11.612Z",
+        "description": "Trays for a meeting, cut and labelled. Order a day or more ahead, and choose the time it arrives."
+      },
+      {
+        "id": "fe31aa57-ca09-474e-9d8c-b70f5e0406cb",
+        "name": "Sweets & drinks",
+        "items": [
+          {
+            "id": "8eebb2d4-bc24-4026-a225-7dc02735d2b5",
+            "name": "Black and white cookie",
+            "image": "photos/black-and-white.jpg",
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.824Z",
+            "categoryId": "fe31aa57-ca09-474e-9d8c-b70f5e0406cb",
+            "description": "A soft, cakey cookie, half vanilla and half chocolate icing.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "11856d40-ed2d-4302-88eb-05b21afb5aeb",
+            "name": "Rugelach",
+            "image": null,
+            "price": 650,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.829Z",
+            "categoryId": "fe31aa57-ca09-474e-9d8c-b70f5e0406cb",
+            "description": "Four rolled cream-cheese pastries with apricot, cinnamon and walnut.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e6603a2d-fad5-4746-8d86-0cf2e429197b",
+            "name": "Egg cream",
+            "image": "photos/egg-cream.jpg",
+            "price": 595,
+            "visible": true,
+            "groupIds": [
+              "1b21b988-3d3d-40aa-ab8f-5ff702833429"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.834Z",
+            "categoryId": "fe31aa57-ca09-474e-9d8c-b70f5e0406cb",
+            "description": "Syrup, cold milk and a hard shot of seltzer, stirred until the head stands up. No egg, no cream.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b5206b76-5949-4d4b-a61e-3823c6b4833f",
+            "name": "Deli soda",
+            "image": null,
+            "price": 325,
+            "visible": true,
+            "groupIds": [
+              "4da94f5e-7091-4551-83bc-98f02f8e644f"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "celery",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.863Z",
+            "categoryId": "fe31aa57-ca09-474e-9d8c-b70f5e0406cb",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "790a312a-a61f-4b61-ae11-7fe1544a4db8",
+            "name": "Drip coffee",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "583db9dc-6142-4cfc-8007-e6709efe23d3"
+            ],
+            "variants": [
+              {
+                "id": "9d9b1d25-31b9-44e9-8a98-17aa975fa636",
+                "name": "12 oz",
+                "price": 325,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ef87103e-642c-4a95-948f-d154c50a62d7",
+                "name": "16 oz",
+                "price": 395,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T16:32:11.868Z",
+            "categoryId": "fe31aa57-ca09-474e-9d8c-b70f5e0406cb",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T16:32:11.616Z",
+        "description": "Baked here in the morning. Egg creams stirred to order."
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 8,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 11,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 5,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-22T05:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "2e40fe59-9bd5-4b9d-a1e5-be1ef8e885fb",
+        "max": 1,
+        "min": 0,
+        "name": "Add a side",
+        "usedBy": 8,
+        "options": [
+          {
+            "id": "89a0dba0-07a8-40b7-afa2-97c252231f46",
+            "name": "Coleslaw, cup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 325,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9c4a468b-22a3-40a1-9e69-ba7d12414573",
+            "name": "Potato salad, cup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 350,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5d0e44d8-4092-4c3b-a34d-3a09850c11ad",
+            "name": "One potato latke",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 325,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e7b54532-e91f-4cf6-9238-126eb38c9044",
+            "name": "Cup of matzo ball soup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 495,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.497Z",
+        "description": ""
+      },
+      {
+        "id": "cc462d20-57cb-4158-8ec0-df172e8d6de4",
+        "max": 3,
+        "min": 0,
+        "name": "Add sides",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "dee70a0f-4cf4-49c3-b9f2-ae1262de370d",
+            "name": "Potato salad",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 1800,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b3f6943f-5103-4abb-9c8c-3a60f6e4f727",
+            "name": "Coleslaw",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 1600,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e33cffd8-7a08-4c6e-a461-e932afc7bcda",
+            "name": "Pickle tray",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 1200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d56038f8-39dd-40b8-bf8c-7c471e37f858",
+            "name": "A dozen black and white cookies",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 3600,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.546Z",
+        "description": "Each serves the whole tray."
+      },
+      {
+        "id": "a1f12c88-1496-4d84-a74d-18ed80539df0",
+        "max": 1,
+        "min": 1,
+        "name": "Bread",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "3cd9ca58-d0d3-46e5-89c7-4f5662c43dfa",
+            "name": "Seeded rye",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e26e03e5-ee21-4f63-856e-62752a240e4b",
+            "name": "Half rye, half challah",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5febd5ea-dc48-4e9e-95aa-5b07b4db0b4d",
+            "name": "Mixed breads",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.541Z",
+        "description": ""
+      },
+      {
+        "id": "de1bedc3-a80b-4086-8cf4-873de2349d15",
+        "max": 1,
+        "min": 1,
+        "name": "Bread",
+        "usedBy": 7,
+        "options": [
+          {
+            "id": "95d45b3c-df09-4c9a-9727-94b0c1d530b8",
+            "name": "Seeded rye",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3189491b-ba66-409f-882b-64550657b635",
+            "name": "Marble rye",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f61aaf29-d765-41a4-ba3a-7c175f001be5",
+            "name": "Pumpernickel",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "aaed1527-dafc-4b4c-ba81-2caad818fd17",
+            "name": "Challah",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "fb96c32a-c099-4878-bc24-25cd229226ad",
+            "name": "Gluten-free bread",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.463Z",
+        "description": "Gluten-free bread is sliced on the same board."
+      },
+      {
+        "id": "3ef3efe8-8506-480a-9d7f-a5ee452e7d87",
+        "max": 1,
+        "min": 0,
+        "name": "Cheese",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "f19145a4-086c-47fa-9010-9d9dcc541d37",
+            "name": "Swiss",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1db97207-d02b-48ba-9cbc-89afd9d751e9",
+            "name": "Provolone",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4fe551dd-8648-4ad8-b5dd-46fe7c3555d2",
+            "name": "Muenster",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.478Z",
+        "description": ""
+      },
+      {
+        "id": "1b21b988-3d3d-40aa-ab8f-5ff702833429",
+        "max": 1,
+        "min": 1,
+        "name": "Flavor",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "7965306d-1f85-4500-95e6-c8ea03a71b52",
+            "name": "Chocolate",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b3b5a766-db6b-4988-be19-f4b3c7c08c35",
+            "name": "Vanilla",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6773b86f-9b32-4a84-ae9c-cd001b9428e2",
+            "name": "Coffee",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.519Z",
+        "description": ""
+      },
+      {
+        "id": "4da94f5e-7091-4551-83bc-98f02f8e644f",
+        "max": 1,
+        "min": 1,
+        "name": "Flavor",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "d2b8610d-4bae-412e-9c97-2741d4ca19db",
+            "name": "Black cherry",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "cb22bc70-62ac-40da-95a5-c21c12c62f3c",
+            "name": "Cream soda",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "444b2d65-13bd-43b8-91f8-d7ef32d0e471",
+            "name": "Celery soda",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "25bc41a7-228b-4b1e-bb8f-d008eed6b2b3",
+            "name": "Ginger ale",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.525Z",
+        "description": ""
+      },
+      {
+        "id": "48e363bd-7ac5-4f0e-8886-5ce1c0d1eb50",
+        "max": 3,
+        "min": 0,
+        "name": "Leave off",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "13eff2a8-4480-4220-adb1-c66492fbe561",
+            "name": "No sauerkraut",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "101cd663-b88e-49c5-af48-505e075374e4",
+            "name": "No Russian dressing",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b3b4296a-da44-46fb-a813-af3ccc3f9877",
+            "name": "No Swiss",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.489Z",
+        "description": ""
+      },
+      {
+        "id": "583db9dc-6142-4cfc-8007-e6709efe23d3",
+        "max": 1,
+        "min": 1,
+        "name": "Milk",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "fe8cfb27-baab-4b45-bce6-5c96c1465cee",
+            "name": "Black",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "85cb7e08-b775-4479-bcc9-59f3e1032abc",
+            "name": "Whole milk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "adc511a7-3c2b-4edc-9db6-b01b4a65c900",
+            "name": "Oat milk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.530Z",
+        "description": ""
+      },
+      {
+        "id": "f4d7cd2c-ee76-4f33-9dd5-6e990274854d",
+        "max": 1,
+        "min": 1,
+        "name": "Mustard",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "327914da-a12e-4883-8bd0-c90c65213c1d",
+            "name": "Spicy brown",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "23656152-73ce-42a7-b8a9-1a1e52cc0eba",
+            "name": "Yellow",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "55af7ece-30e8-41cb-9b4c-8592f3b53475",
+            "name": "Honey mustard",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "dd1b99ac-81fb-498d-8fa7-00e5c6751658",
+            "name": "No mustard",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.472Z",
+        "description": ""
+      },
+      {
+        "id": "0ef12f16-34b7-4262-953e-7878a8c398d4",
+        "max": 4,
+        "min": 0,
+        "name": "Pile it on",
+        "usedBy": 4,
+        "options": [
+          {
+            "id": "32a649b4-2667-4045-b416-56100020c266",
+            "name": "Extra meat, 2 oz",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 400,
+            "availableAgainAt": null
+          },
+          {
+            "id": "60e7c280-184e-43c7-ac92-155704c2ecae",
+            "name": "Coleslaw on it",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "69e096d2-849f-4669-9936-7ed553357bb9",
+            "name": "Sauerkraut",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "92e340a8-e034-4616-b781-281969e10941",
+            "name": "Russian dressing",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "344412a7-725b-4573-8426-7a6046ebfd0d",
+            "name": "Grilled onions",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0c90f366-d6e5-4bd8-bc7f-63ce0f32ba67",
+            "name": "Pickled peppers",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2a0a8afe-0d74-4492-9b16-e043ff7ab4da",
+            "name": "Fried egg",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 175,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.483Z",
+        "description": "Up to four."
+      },
+      {
+        "id": "6053ff34-322d-419f-b943-4cdb66b9f4c1",
+        "max": 1,
+        "min": 1,
+        "name": "Sauce",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "b3f01f86-469c-435b-96b1-cdc3a92bd431",
+            "name": "Barbecue",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b31e8519-083e-4e35-9d4f-4581961e2d61",
+            "name": "Hot barbecue",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "18dfb4b8-ec3a-4cad-bd52-3e47f95cdfcb",
+            "name": "Sauce on the side",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.502Z",
+        "description": ""
+      },
+      {
+        "id": "837f430c-2d0e-442d-850c-b86c452b3cce",
+        "max": 1,
+        "min": 1,
+        "name": "Slice",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "59e1a417-970e-480f-ad66-a1ea6d927576",
+            "name": "Thin, for sandwiches",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "06289f8f-fb38-462d-a873-f590247a917c",
+            "name": "Shaved",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "13337a0d-eb66-43f6-869a-222fff6415a0",
+            "name": "Thick",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.508Z",
+        "description": "Cut on the slicer when your order comes in."
+      },
+      {
+        "id": "a92f3e59-3432-42bc-aed1-efa2b7dde826",
+        "max": 1,
+        "min": 1,
+        "name": "The mix",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "81dbf4b1-2cfb-4972-931b-2fc1174be2c1",
+            "name": "The classics: corned beef, pastrami, turkey",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e02a6918-8a61-43ce-9f55-d73fad5ec7f9",
+            "name": "Half meat, half vegetarian",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1cddcff5-96c5-4f3b-9dae-6088d9a86cf3",
+            "name": "All vegetarian",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.536Z",
+        "description": ""
+      },
+      {
+        "id": "808810d4-d456-4061-9cf0-7911913b5917",
+        "max": 2,
+        "min": 0,
+        "name": "With",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "bffb9318-046b-4061-9633-a2e168ad2a99",
+            "name": "Applesauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "437e69e9-e343-40ed-8a16-0207546244ae",
+            "name": "Sour cream",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.514Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "The Rye Counter",
+    "phone": "+12165550148",
+    "email": "hello@ryecounter.example",
+    "addressLine1": "2214 Lorain Yard",
+    "addressLine2": null,
+    "locality": "Cleveland",
+    "region": "OH",
+    "postcode": "44113",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/New_York",
+    "taxMode": "exclusive",
+    "taxRatePpm": 80000,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 12,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 40,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 5,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "07:00",
+          "closes": "16:00",
+          "weekday": 1
+        },
+        {
+          "opens": "07:00",
+          "closes": "16:00",
+          "weekday": 2
+        },
+        {
+          "opens": "07:00",
+          "closes": "16:00",
+          "weekday": 3
+        },
+        {
+          "opens": "07:00",
+          "closes": "16:00",
+          "weekday": 4
+        },
+        {
+          "opens": "07:00",
+          "closes": "17:00",
+          "weekday": 5
+        },
+        {
+          "opens": "08:00",
+          "closes": "16:00",
+          "weekday": 6
+        },
+        {
+          "opens": "09:00",
+          "closes": "15:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "cae9e565-2a0e-4a51-88df-0381ececf8a6",
+        "fee": 299,
+        "name": "Ohio City",
+        "active": true,
+        "minimum": 1500,
+        "freeOver": 4500,
+        "postcodes": [],
+        "updatedAt": "2026-12-21T16:32:11.426Z"
+      },
+      {
+        "id": "71f41647-143d-4b46-89dd-09569ec3e31b",
+        "fee": 399,
+        "name": "Detroit-Shoreway",
+        "active": true,
+        "minimum": 2000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "44102"
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.434Z"
+      },
+      {
+        "id": "ff7b4f8e-2517-41f4-805d-9f5481f71691",
+        "fee": 499,
+        "name": "Downtown",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "44114"
+          },
+          {
+            "match": "exact",
+            "postcode": "44115"
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.441Z"
+      },
+      {
+        "id": "a9a827e5-43a9-49c0-b049-d63c7dea54a0",
+        "fee": 599,
+        "name": "Lakewood",
+        "active": false,
+        "minimum": 3500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "44107"
+          }
+        ],
+        "updatedAt": "2026-12-21T16:32:11.446Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

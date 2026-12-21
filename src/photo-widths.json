@@ -1,0 +1,102 @@
+{
+  "photos/hero.jpg": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+  ],
+  "photos/share.jpg": [],
+  "photos/corned-beef.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/pastrami.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/reuben.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/polish-boy.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/egg-salad.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/beet-reuben.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/matzo-ball.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/latkes.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/pickles.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/black-and-white.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/egg-cream.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/tray.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/slicer.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/rye.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/room.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ]
+}

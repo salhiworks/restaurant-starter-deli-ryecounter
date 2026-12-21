@@ -1,0 +1,16 @@
+{
+  "items": {
+    "Corned beef on rye": "photos/corned-beef.jpg",
+    "Pastrami on rye": "photos/pastrami.jpg",
+    "The Reuben": "photos/reuben.jpg",
+    "Polish Boy": "photos/polish-boy.jpg",
+    "Egg salad on challah": "photos/egg-salad.jpg",
+    "Smoked beet Reuben": "photos/beet-reuben.jpg",
+    "Matzo ball soup": "photos/matzo-ball.jpg",
+    "Potato latkes": "photos/latkes.jpg",
+    "Pickle dish": "photos/pickles.jpg",
+    "Black and white cookie": "photos/black-and-white.jpg",
+    "Egg cream": "photos/egg-cream.jpg",
+    "Sandwich tray": "photos/tray.jpg"
+  }
+}
