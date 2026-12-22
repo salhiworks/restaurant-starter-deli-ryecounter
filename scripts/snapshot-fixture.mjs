@@ -79,7 +79,53 @@ try {
   await call('restaurant_admin_save_payment_methods', { p_methods: [{ code: 'cash', enabled: true, pickup: true, delivery: true }, { code: 'card_in_person', enabled: true, pickup: true, delivery: true }] });
 
   // ---- Option groups --------------------------------------------------------
-  const group = async (g) => (await call('restaurant_admin_save_modifier_group', { p_group: g })).id;
+  // What an option brings into a dish. Every dish that offers it says "may contain",
+  // so a choice never adds an allergen the page did not mention.
+  const BRINGS = {
+    'A dozen black and white cookies': ['gluten', 'eggs', 'soybeans', 'milk'],
+    'Barbecue': ['soybeans'],
+    'Celery soda': ['celery'],
+    'Challah': ['gluten', 'eggs'],
+    'Cup of matzo ball soup': ['gluten', 'eggs', 'celery'],
+    'Fried egg': ['eggs'],
+    'Half rye, half challah': ['gluten', 'eggs', 'sesame'],
+    'Honey mustard': ['mustard'],
+    'Hot barbecue': ['soybeans'],
+    'Marble rye': ['gluten'],
+    'Mixed breads': ['gluten', 'eggs', 'sesame'],
+    'Muenster': ['milk'],
+    'Oat milk': ['gluten'],
+    'One potato latke': ['gluten', 'eggs'],
+    'Potato salad': ['eggs', 'celery', 'mustard'],
+    'Potato salad, cup': ['eggs', 'celery', 'mustard'],
+    'Provolone': ['milk'],
+    'Pumpernickel': ['gluten'],
+    'Russian dressing': ['eggs', 'mustard'],
+    'Seeded rye': ['gluten', 'sesame'],
+    'Sour cream': ['milk'],
+    'Spicy brown': ['mustard'],
+    'Swiss': ['milk'],
+    'Whole milk': ['milk'],
+    'Yellow': ['mustard'],
+  };
+  const broughtBy = new Map();
+  const group = async (g) => {
+    const { id } = await call('restaurant_admin_save_modifier_group', { p_group: g });
+    broughtBy.set(id, g.options.flatMap((x) => BRINGS[x.name] ?? []));
+    return id;
+  };
+  const withOptions = (i) => {
+    if (!i.allergens) return i;
+    const stated = new Set(i.allergens.map((x) => x.code));
+    const added = [...new Set((i.groupIds ?? []).flatMap((id) => broughtBy.get(id) ?? []))].filter((code) => !stated.has(code));
+    // A dish is not called gluten-free or dairy-free when one of its own options is not.
+    const off = [added.includes('gluten') && 'gluten_free', added.includes('milk') && 'dairy_free'];
+    return {
+      ...i,
+      allergens: [...i.allergens, ...added.map((code) => ({ code, level: 'may_contain' }))],
+      ...(i.dietaryTags ? { dietaryTags: i.dietaryTags.filter((tag) => !off.includes(tag)) } : {}),
+    };
+  };
   const o = (name, priceDelta = 0, isDefault = false) => ({ name, priceDelta, isDefault });
   const bread = await group({ name: 'Bread', description: 'Gluten-free bread is sliced on the same board.', min: 1, max: 1, options: [o('Seeded rye', 0, true), o('Marble rye'), o('Pumpernickel'), o('Challah'), o('Gluten-free bread', 150)] });
   const mustard = await group({ name: 'Mustard', min: 1, max: 1, options: [o('Spicy brown', 0, true), o('Yellow'), o('Honey mustard'), o('No mustard')] });
@@ -108,7 +154,7 @@ try {
   const A = (codes, may = []) => ({ allergenInfo: 'provided', allergens: [...codes.map((code) => ({ code, level: 'contains' })), ...may.map((code) => ({ code, level: 'may_contain' }))] });
   const v = (name, price) => ({ name, price });
   const ids = {};
-  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...i } })).id; return ids[i.name]; };
+  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...withOptions(i) } })).id; return ids[i.name]; };
   const RYE = ['gluten'];
   await item({ categoryId: slicer, name: 'Corned beef on rye', description: 'Hand-sliced corned beef, piled on seeded rye with spicy brown mustard. A half-sour pickle on the side.', variants: [v('Regular', 1450), v('Overstuffed', 1895)], groupIds: [bread, mustard, cheese, pileOn, side], ...A([...RYE, 'mustard'], ['sesame', 'milk']), maxQuantity: 10 });
   await item({ categoryId: slicer, name: 'Pastrami on rye', description: 'Smoked brisket with a black-pepper and coriander crust, sliced thick on seeded rye with spicy brown mustard.', variants: [v('Regular', 1550), v('Overstuffed', 1995)], groupIds: [bread, mustard, cheese, pileOn, side], ...A([...RYE, 'mustard'], ['sesame', 'milk']), maxQuantity: 10 });
